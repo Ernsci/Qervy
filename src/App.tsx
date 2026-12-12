@@ -2,7 +2,7 @@ import { ArrowRight, BookOpen, Brain, CalendarClock, CreditCard, Download, FileT
 
 const DOWNLOAD_URL =
   import.meta.env.VITE_DOWNLOAD_URL ||
-  'https://expo.dev/accounts/brion312/projects/studyflow/builds/df87f239-9b9c-4d19-9451-bd02bed82a46';
+  'https://github.com/Ernsci/StudyFlow-Website/releases/latest/download/StudyFlow.apk';
 const VERSION = import.meta.env.VITE_VERSION || '1.0.5';
 const DISCORD = 'https://discord.gg/MwjpYSA5jg';
 const SITE = 'https://port.itsazstudio.xyz';
