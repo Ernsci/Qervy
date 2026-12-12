@@ -3,9 +3,8 @@ import { ArrowRight, BookOpen, Brain, CalendarClock, CreditCard, Download, FileT
 const DOWNLOAD_URL =
   import.meta.env.VITE_DOWNLOAD_URL ||
   'https://github.com/Ernsci/StudyFlow-Website/releases/latest/download/StudyFlow.apk';
-const VERSION = import.meta.env.VITE_VERSION || '1.0.5';
+const VERSION = import.meta.env.VITE_VERSION || '1.0.6';
 const DISCORD = 'https://discord.gg/MwjpYSA5jg';
-const SITE = 'https://port.itsazstudio.xyz';
 
 const features = [
   {
@@ -108,9 +107,7 @@ export default function App() {
                 </a>
               </div>
 
-              <p className="mt-4 text-xs text-muted">
-                Version {VERSION} • Android APK install link • Free daily credits included
-              </p>
+
             </div>
 
             <div className="animate-fade-up delay-2">
@@ -231,14 +228,9 @@ export default function App() {
 
       <footer className="border-t border-line">
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-8 sm:flex-row sm:items-center sm:justify-between">
-          <div className="flex items-center gap-3">
-            <img src="/icon.png" alt="" width={28} height={28} className="h-7 w-7 rounded-lg" />
-            <p className="text-sm text-muted">© {new Date().getFullYear()} ItsAzStudio. StudyFlow.</p>
-          </div>
+          <p className="text-sm text-muted">© {new Date().getFullYear()} ItsAzStudio.</p>
           <div className="flex flex-wrap items-center gap-4 text-sm text-muted">
-            <a href={SITE} target="_blank" rel="noopener noreferrer" className="hover:text-text">Portfolio</a>
             <a href={DISCORD} target="_blank" rel="noopener noreferrer" className="hover:text-text">Discord</a>
-            <a href={DOWNLOAD_URL} target="_blank" rel="noopener noreferrer" className="hover:text-text">Download</a>
           </div>
         </div>
       </footer>
