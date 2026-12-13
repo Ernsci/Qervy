@@ -46,7 +46,7 @@ function Header() {
         <a href="/" className="flex items-center gap-3 rounded-lg">
           <img src="/icon.png" alt="" width={36} height={36} className="h-9 w-9 rounded-xl" />
           <span className="font-display text-[17px] font-semibold tracking-[-0.01em]">
-            Study<span className="text-muted">Flow</span>
+            Qervy
           </span>
         </a>
         <nav aria-label="Main" className="flex items-center gap-1">
