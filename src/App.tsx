@@ -2,7 +2,7 @@ import { ArrowRight, BookOpen, Brain, CalendarClock, CreditCard, Download, FileT
 
 const DOWNLOAD_URL =
   import.meta.env.VITE_DOWNLOAD_URL ||
-  'https://github.com/Ernsci/StudyFlow-Website/releases/latest/download/StudyFlow.apk';
+  'https://github.com/Ernsci/Qervy/releases/latest/download/Qervy.apk';
 const VERSION = import.meta.env.VITE_VERSION || '1.1.0';
 const DISCORD = 'https://discord.gg/MwjpYSA5jg';
 

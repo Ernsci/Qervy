@@ -28,7 +28,7 @@ Set the custom domain to `flow.itsazstudio.xyz` in Cloudflare Pages.
 ## Environment variables (Cloudflare Pages)
 Set these in Cloudflare Pages (Build & deployments → Environment variables):
 
-- `VITE_DOWNLOAD_URL` (or `DOWNLOAD_URL`) = latest Qervy APK/build URL (default: GitHub Releases latest `StudyFlow.apk`)
+- `VITE_DOWNLOAD_URL` (or `DOWNLOAD_URL`) = latest Qervy APK/build URL (default: GitHub Releases latest `Qervy.apk`)
 - `VITE_VERSION` (or `VERSION`) = latest version (e.g. `1.0.5`)
 
 Both name forms work (vite config maps them). Values are injected at build time — after changing them, trigger a redeploy in Cloudflare Pages.
