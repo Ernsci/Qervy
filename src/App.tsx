@@ -85,7 +85,7 @@ export default function App() {
                 <span className="block text-muted">Flow through it.</span>
               </h1>
               <p className="mt-6 max-w-xl text-base leading-7 text-muted sm:text-lg">
-                StudyFlow turns your documents into study guides, flashcards, and quizzes — so you spend less time organizing and more time learning.
+                Qervy turns your documents into study guides, flashcards, and quizzes — so you spend less time organizing and more time learning.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -113,9 +113,9 @@ export default function App() {
             <div className="animate-fade-up delay-2">
               <div className="rounded-3xl border border-line bg-panel p-6 sm:p-8">
                 <div className="flex items-center gap-4">
-                  <img src="/icon.png" alt="StudyFlow app icon" width={72} height={72} className="h-[72px] w-[72px] rounded-2xl border border-line" />
+                  <img src="/icon.png" alt="Qervy app icon" width={72} height={72} className="h-[72px] w-[72px] rounded-2xl border border-line" />
                   <div>
-                    <p className="font-display text-2xl font-semibold tracking-[-0.02em]">StudyFlow</p>
+                    <p className="font-display text-2xl font-semibold tracking-[-0.02em]">Qervy</p>
                     <p className="mt-1 text-sm text-muted">by ItsAzStudio</p>
                   </div>
                 </div>
@@ -190,7 +190,7 @@ export default function App() {
                 <li className="flex gap-3"><span className="font-mono text-gold">1.</span><span>Download the Android build using the button below.</span></li>
                 <li className="flex gap-3"><span className="font-mono text-gold">2.</span><span>Open the downloaded file on your Android device.</span></li>
                 <li className="flex gap-3"><span className="font-mono text-gold">3.</span><span>If asked, allow install from your browser/file manager, then install.</span></li>
-                <li className="flex gap-3"><span className="font-mono text-gold">4.</span><span>Open StudyFlow and sign in to start studying.</span></li>
+                <li className="flex gap-3"><span className="font-mono text-gold">4.</span><span>Open Qervy and sign in to start studying.</span></li>
               </ol>
             </div>
 
@@ -198,12 +198,12 @@ export default function App() {
               <p className="font-mono text-xs uppercase tracking-[0.16em] text-muted">Download</p>
               <h2 className="mt-4 font-display text-2xl font-semibold tracking-[-0.02em]">Get the latest update</h2>
               <p className="mt-4 text-sm leading-6 text-muted">
-                Download the current StudyFlow Android build. When a new version is released, this page will point to the latest update.
+                Download the current Qervy Android build. When a new version is released, this page will point to the latest update.
               </p>
               <div className="mt-6 rounded-xl border border-line bg-ink px-4 py-4">
                 <div className="flex items-center justify-between gap-4">
                   <div>
-                    <p className="text-sm font-medium">StudyFlow for Android</p>
+                    <p className="text-sm font-medium">Qervy for Android</p>
                     <p className="mt-1 text-xs text-muted">Version {VERSION} • Preview build</p>
                   </div>
                   <span className="rounded-full border border-line px-2.5 py-1 font-mono text-[11px] text-muted">APK</span>
@@ -216,7 +216,7 @@ export default function App() {
                 className="mt-6 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-gold px-6 py-3.5 text-sm font-semibold text-gold-ink transition-opacity hover:opacity-90"
               >
                 <Download size={18} aria-hidden="true" />
-                Download StudyFlow v{VERSION}
+                Download Qervy v{VERSION}
               </a>
               <p className="mt-3 text-center text-xs text-muted">
                 Need help? <a href={DISCORD} target="_blank" rel="noopener noreferrer" className="text-text underline decoration-line underline-offset-4 hover:decoration-gold">Join Discord</a>
