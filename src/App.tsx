@@ -230,6 +230,9 @@ export default function App() {
         <div className="mx-auto flex max-w-6xl flex-col gap-4 px-5 py-8 sm:flex-row sm:items-center sm:justify-between">
           <p className="text-sm text-muted">© {new Date().getFullYear()} ItsAzStudio.</p>
           <div className="flex flex-wrap items-center gap-4 text-sm text-muted">
+            <a href="/privacy.html" className="hover:text-text">Privacy Policy</a>
+            <a href="/terms.html" className="hover:text-text">Terms</a>
+            <a href="/delete-account.html" className="hover:text-text">Delete Account</a>
             <a href={DISCORD} target="_blank" rel="noopener noreferrer" className="hover:text-text">Discord</a>
           </div>
         </div>
